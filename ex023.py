@@ -1,0 +1,5 @@
+n = str(input('Escreva um número de 0 a 9999:'))
+print('UNIDADE={}'.format(n[3]))
+print('DEZENA={}'.format(n[2]))
+print('CENTENA={}'.format(n[1]))
+print('MILHAR={}'.format(n[0]))
